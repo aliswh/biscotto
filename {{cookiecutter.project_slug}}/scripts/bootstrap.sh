@@ -12,7 +12,7 @@ if ! command -v uv >/dev/null 2>&1; then
 fi
 
 if [ ! -d ".datalad" ]; then
-  datalad create -c text2git .
+  datalad create --force -c text2git .
 fi
 
 git annex version

@@ -26,7 +26,7 @@ need to rerun bootstrap or complete setup manually, use:
 Manual equivalent:
 
 ```bash
-datalad create -c text2git .
+datalad create --force -c text2git .
 uv sync
 source .venv/bin/activate
 uv run pre-commit install
@@ -46,7 +46,7 @@ uv run hf auth whoami
 4. Initialize the project dataset:
 
 ```bash
-datalad create -c text2git .
+datalad create --force -c text2git .
 ```
 
 5. Create the environment and install dependencies:
@@ -82,7 +82,7 @@ uv run pre-commit run --all-files
 Initialize the project dataset:
 
 ```bash
-datalad create -c text2git .
+datalad create --force -c text2git .
 ```
 
 Check where annexed content lives:
