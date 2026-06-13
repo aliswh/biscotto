@@ -1,0 +1,8 @@
+{
+  "project_name": "My Project",
+  "project_slug": "my-project",
+  "package_name": "my_project",
+  "project_description": "Research and ML project scaffolded from biscotto.",
+  "author_name": "Alice Schiavone",
+  "python_version": "3.11"
+}

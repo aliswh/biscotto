@@ -1,0 +1,22 @@
+.DS_Store
+.python-version
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Local scratch output. Do not ignore data/ here: Datalad/git-annex needs those
+# paths to remain Git-visible so annex pointers can be tracked normally.
+*.log
+
+plots/*
+!plots/.gitkeep
+
+# Local notes stay private by default.
+docs/notes/*
+!docs/notes/README.md
