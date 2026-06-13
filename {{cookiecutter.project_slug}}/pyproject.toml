@@ -23,7 +23,7 @@ dependencies = [
   "torch>=2.3.0",
   "transformers>=4.52.0",
   "visidata>=3.1.1",
-  "vllm>=0.8.5"
+  "vllm>=0.8.5; sys_platform == 'linux'"
 ]
 
 [dependency-groups]

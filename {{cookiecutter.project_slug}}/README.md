@@ -8,7 +8,7 @@
 - `uv`
 - PyTorch
 - Hugging Face (`transformers`, `datasets`, `huggingface-hub`, `accelerate`)
-- `vllm`
+- `vllm` on supported Linux platforms
 - `seaborn`
 - `marimo`
 - `visidata`
@@ -123,7 +123,8 @@ uv run hf auth login
 
 ## Dependency Notes
 
-- `torch` and `vllm` can require platform-specific install choices, especially on macOS and Apple Silicon.
+- `torch` can require platform-specific install choices, especially on macOS and Apple Silicon.
+- `vllm` is included only on Linux by default because its dependency stack does not install cleanly on macOS.
 - If the default `uv sync` resolution is not appropriate for your machine, adjust those package pins before first install.
 - Keep the general project metadata in `pyproject.toml`; use `uv add ...` for changes instead of hand-editing dependency lists when possible.
 
