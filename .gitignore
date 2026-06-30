@@ -1,3 +1,45 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# ML Model files
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.safetensors
+
+# Training artifacts
+logs/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+checkpoints/
+
+# Data
+data/
+*.csv
+*.h5
+*.hdf5
+*.h5py
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# TensorBoard
+events.out.tfevents.*
+
+# Medical imaging
+*.nii
+*.nii.gz
+*.gz
+*.dcm
+*.DCM
+*.mha
+*.mhd
+*.raw
+*.nrrd
+*.lsm
