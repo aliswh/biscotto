@@ -2,7 +2,7 @@
 
 # Biscotto Cookiecutter
 
-This repository is a `cookiecutter` template for Python research and ML projects with:
+![biscotto cookie icon](icon.png) *Biscotto* ![biscotto cookie icon](icon.png) is a `cookiecutter` template for Python research and ML projects with:
 
 - `uv` for environment and dependency management
 - Python `3.11`
@@ -11,9 +11,9 @@ This repository is a `cookiecutter` template for Python research and ML projects
 - `pre-commit` with `isort` and `Ruff`
 - A notebook, scripts, plots, docs, and private notes structure
 
-## Bootstrap a New Project
+## Bootstrap a New Project with Biscotto ![biscotto cookie icon](icon.png)
 
-Create a new project from this template: ![biscotto cookie icon](icon.png)
+Create a new project from this template: 
 
 ```bash
 cookiecutter /path/to/biscotto
