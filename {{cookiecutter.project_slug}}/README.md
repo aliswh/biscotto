@@ -1,3 +1,5 @@
+![biscotto cookie icon](icon160.png)
+
 # {{cookiecutter.project_name}}
 
 {{cookiecutter.project_description}}
@@ -16,7 +18,8 @@
 
 ## Quick Start
 
-The post-generation hook attempts to initialize the project automatically. If you
+The post-generation hook attempts to initialize the project automatically: ![biscotto cookie icon](icon.png)
+If you
 need to rerun bootstrap or complete setup manually, use:
 
 ```bash
@@ -75,6 +78,8 @@ uv run pre-commit run --all-files
 - Save rendered figures in `plots/`.
 - Save exported tables, figures, reports, and experiment artifacts in `results/`.
 - Put project-facing documentation in `docs/`.
+- Fill in `docs/PROJECT_METADATA.md` (PI, collaborators, grants) and keep the
+  `docs/DMP.md` data-management plan up to date as data provenance changes.
 - Keep private project notes in `docs/notes/`; that directory is git-ignored except for its README.
 
 ## Datalad / git-annex
@@ -157,6 +162,8 @@ data/
 results/
 plots/
 docs/
+  PROJECT_METADATA.md
+  DMP.md
   containers/
   notes/
 ```

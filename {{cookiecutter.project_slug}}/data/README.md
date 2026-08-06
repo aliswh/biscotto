@@ -29,3 +29,6 @@ data/
   external/
   intermediate/
 ```
+
+Track dataset origins, preprocessing steps, and missing values in the
+`docs/DMP.md` Data Management Plan.

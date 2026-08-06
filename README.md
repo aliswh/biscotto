@@ -1,3 +1,5 @@
+![biscotto cookie icon](icon160.png)
+
 # Biscotto Cookiecutter
 
 This repository is a `cookiecutter` template for Python research and ML projects with:
@@ -11,7 +13,7 @@ This repository is a `cookiecutter` template for Python research and ML projects
 
 ## Bootstrap a New Project
 
-Create a new project from this template:
+Create a new project from this template: ![biscotto cookie icon](icon.png)
 
 ```bash
 cookiecutter /path/to/biscotto
@@ -52,3 +54,8 @@ dataset-initialization details.
 - `cookiecutter.json`: template variables
 - `hooks/post_gen_project.py`: post-generation bootstrap hook
 - `{{ cookiecutter.project_slug }}/`: generated project skeleton
+- Generated `docs/` includes `PROJECT_METADATA.md` (PI, collaborators, grants),
+  `DMP.md` (Data Management Plan / data-provenance packing list), and a private
+  `docs/notes/` folder that is git-ignored by default
+- Generated `.vscode/settings.json`: ruff as formatter/linter, pytest config,
+  and the `.venv` interpreter, so a fresh VSCode setup matches the project
