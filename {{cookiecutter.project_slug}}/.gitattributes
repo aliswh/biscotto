@@ -1,0 +1,6 @@
+# Everything is Git-tracked by default; only big datasets under the data
+# store area (data/) are annex-managed.
+* annex.backend=MD5E
+**/.git* annex.largefiles=nothing
+* annex.largefiles=nothing
+data/** annex.largefiles=largerthan=10MB

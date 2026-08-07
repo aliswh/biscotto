@@ -13,6 +13,16 @@ fi
 
 if [ ! -d ".datalad" ]; then
   datalad create --force -c text2git .
+  # Replace the text2git preset's broad binary rule: only big datasets under
+  # data/ are annex-managed. Images, code, and configs stay plain Git files.
+  cat > .gitattributes <<'EOF'
+# Everything is Git-tracked by default; only big datasets under the data
+# store area (data/) are annex-managed.
+* annex.backend=MD5E
+**/.git* annex.largefiles=nothing
+* annex.largefiles=nothing
+data/** annex.largefiles=largerthan=10MB
+EOF
 fi
 
 git annex version
